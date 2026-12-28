@@ -22,7 +22,7 @@ page:
   - type: youtube
     data: 27yqGvWMsSs
     desc: |-
-      However performance was eventually resolved, and the app features baked raytraced lighting, HDR, automatic exposure and a nice FPV post processing filter to bring it all together.
+      However, performance was eventually resolved, and the app features baked raytraced lighting, HDR, automatic exposure and a nice FPV post processing filter to bring it all together.
       In a later update, I oversaw a complete rework the lighting system, switching from probes to more accurate lightmaps. We also added vertex animated foliage, flags and banners, ported sounds from the original game, and added more detailed water features in the world.
   - type: image
     data: menu.png
