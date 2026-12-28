@@ -1,0 +1,27 @@
+title: THPG FPV
+tags:
+  - 2026
+  - AI
+  - Blender
+links:
+  - link: https://github.com/swift502/THPG-FPV
+    title: GitHub page
+  - link: https://libfpv.com
+    title: libfpv
+page:
+  - type: image
+    data: spawn_select.png
+    desc: |-
+      AI-developed drone simulator set in the map of Tony Hawk's Proving Ground. A dream come true to be able to fly an FPV drone in my all-time favorite map, which turns out to be very suitable to FPV flight, due to its compact open world layout and a surprising amount of verticality for a Tony Hawk game.
+      Flight model belongs to the incredible [libfpv](https://github.com/hammerill/libfpv) library.
+  - type: youtube
+    data: aJT5w7ToTjY
+    desc: |-
+      I decided a standalone Bevy app would be a good approach to overcome the poor framerate of the original game, as input latency is very important for FPV piloting. However I was disappointed to find Bevy quite immature, having had to instruct the AI to resolve lots of performance issues and window management issues.
+      Even the raytraced global illumination had to be written essentially from scratch, as Bevy's touted Solaris GI solution, which I initially hoped to use, would be too demanding for our use case.
+  - type: youtube
+    data: 27yqGvWMsSs
+    desc: I knew I wanted raytraced lighting, HDR, automatic exposure and a nice FPV post processing filter to bring it all together. In a later update, I oversaw a complete rework the lighting system, switching from probes to more accurate lightmaps. We also added vertex animated foliage, flags and banners, ported sounds from the original game, and added more detailed water features in the world.
+  - type: image
+    data: menu.png
+    desc: I oversaw the design of the UI, I really liked the Cappucino theme of the Copilot Desktop app, so that was a starting point, and it changed a lot from there as features were added and the final shape of the necessary UI was became clearer.

@@ -9,18 +9,18 @@
     "generate-schema": "ts-json-schema-generator --path src/scripts/interfaces.ts --type ProjectData --out src/schemas/project.schema.json"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource/catamaran": "^5.3.1",
     "@fontsource/fragment-mono": "^5.3.1",
     "@fontsource/solway": "^5.3.1",
     "@google/model-viewer": "^4.4.0",
     "@oscnord/get-video-resolution": "^2.5.0",
     "@rollup/plugin-yaml": "^5.1.0",
-    "astro": "^7.4.14",
-    "image-size": "^2.3.0",
-    "marked": "^18.4.1",
+    "astro": "^7.5.3",
+    "image-size": "^2.4.0",
+    "marked": "^18.4.4",
     "normalize.css": "^8.0.1",
-    "remove-markdown": "^0.8.3",
+    "remove-markdown": "^0.8.4",
     "ts-json-schema-generator": "^2.10.0"
   }
 }
