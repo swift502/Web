@@ -23,7 +23,7 @@ page:
     data: 27yqGvWMsSs
     desc: |-
       However, performance was eventually resolved, and the app features baked raytraced lighting, HDR, automatic exposure and a nice FPV post processing filter to bring it all together.
-      In a later update, I oversaw a complete rework the lighting system, switching from probes to more accurate lightmaps. We also added vertex animated foliage, flags and banners, ported sounds from the original game, and added more detailed water features in the world.
+      In a later update, I oversaw a complete rework the lighting system, switching from probes to more accurate lightmaps. I also added vertex animation for foliage, flags and banners, ported sounds from the original game, and added more water features throughout the map.
   - type: image
     data: menu.png
     desc: I oversaw the design of the UI, I really liked the Cappucino theme of the Copilot Desktop app, so that was a starting point, and it changed a lot from there as features were added and the final shape of the necessary UI was became clearer.
